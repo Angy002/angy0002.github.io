@@ -1,0 +1,65 @@
+@import url(https://fonts.googleapis.com/css?family=Michroma&display=swap);
+
+
+body {
+    font-family: Michroma, serif;
+    background: linear-gradient(95deg, #2b00ff 0%, #000000 100%);
+}
+
+
+.nav-link {
+    color: aquamarine;
+}
+
+.navbar-nav .nav-link.active {
+    color: rgb(255, 112, 112);
+}
+
+.navbar-brand img {
+    width: 70px;
+}
+
+.navbar-toggler-icon {
+    color: blueviolet;
+}
+
+.sidebar {
+    color: #f9f9f9;
+    background: linear-gradient(270deg, #2b00ff 0%, #000000 100%);
+}
+.card{
+    background: linear-gradient(270deg, #2b00ff 0%, #000000 100%);
+
+}
+.card p{
+    color: aliceblue;
+}
+.card-title{
+    color: rgb(93, 0, 255);
+}
+
+.card a{
+    text-decoration: none;
+    color: aliceblue;
+    
+}
+
+.slidetext,
+.footer-text{
+    color: aqua;
+    margin: auto auto
+}
+footer{
+    background: linear-gradient(270deg, #2b00ff 0%, #000000 100%);
+
+}
+.media-links{
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+}
+@media (max-width: 755px){
+    .carousel-indicators{
+        display: none;
+    }
+}
